@@ -1,0 +1,141 @@
+{
+  "basics": {
+    "name": "R. Kaviya Shree",
+    "title": "B.Tech Artificial Intelligence and Data Science Student",
+    "phone": "+91 8608224241",
+    "email": "kaviyashreeravikumar78@gmail.com",
+    "location": "Coimbatore, Tamil Nadu",
+    "profiles": {
+      "linkedin": "https://www.linkedin.com/in/kaviya-shree-r-ab5060346",
+      "github": "https://github.com/kaviyashreeravikumar78-del"
+    }
+  },
+  "education": [
+    {
+      "institution": "Kathir College of Engineering",
+      "degree": "B.Tech Artificial Intelligence and Data Science",
+      "cgpa": 8.13,
+      "expectedGraduation": "2028"
+    },
+    {
+      "institution": "Mani Higher Secondary School",
+      "level": "Higher Secondary (HSE)",
+      "percentage": 73
+    },
+    {
+      "institution": "Mani Higher Secondary School",
+      "level": "SSLC",
+      "percentage": 79.4
+    }
+  ],
+  "summary": "B.Tech Artificial Intelligence and Data Science student (CGPA 8.13) with hands-on project experience in AI-powered applications, web development, and database management using Python, Flask, FastAPI, and MongoDB. Interested in software development, emerging technologies, and applied AI. Seeking an internship to apply my skills, gain practical industry experience, and contribute to the team.",
+  "projects": [
+    {
+      "name": "Research Co-Pilot – AI-Powered Research Discovery and Collaboration Platform",
+      "technologies": [
+        "React",
+        "Python",
+        "FastAPI",
+        "MongoDB",
+        "Redis",
+        "Google Gemini API"
+      ],
+      "highlights": [
+        "Developed an AI-powered research platform that connects research paper discovery with collaborative implementation.",
+        "Integrated arXiv, Semantic Scholar, and GitHub APIs to retrieve research papers and related code repositories.",
+        "Designed a multi-agent architecture with Search, Relevance, Repository Finder, Repository Analyzer, and Trust Agents.",
+        "Used Google Gemini to evaluate research relevance, analyze repository credibility, and recommend suitable team members.",
+        "Designed collaboration features including research communities, team formation, task management, and project showcasing."
+      ]
+    },
+    {
+      "name": "SmartSMS Cleaner AI",
+      "technologies": [
+        "Flutter",
+        "FastAPI",
+        "DistilBERT",
+        "SQLite"
+      ],
+      "highlights": [
+        "Developed an AI-powered SMS classification application using Flutter and FastAPI.",
+        "Integrated a trained DistilBERT-based model to classify SMS messages into categories.",
+        "Implemented local SQLite storage for managing prediction results and SMS metadata.",
+        "Designed with a focus on privacy by avoiding storage of SMS message bodies."
+      ]
+    },
+    {
+      "name": "StudyOS – AI-Powered Study Management Platform",
+      "technologies": [
+        "Flask",
+        "HTML",
+        "CSS",
+        "MongoDB",
+        "Google Gemini API"
+      ],
+      "highlights": [
+        "Developed an AI-powered study platform to help students organize subjects, manage study schedules, and track learning progress.",
+        "Integrated Google's Gemini API to generate personalized study plans."
+      ]
+    },
+    {
+      "name": "IconVerse – Desktop Customization Platform",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "React JS"
+      ],
+      "highlights": [
+        "Designed and developed a web platform for discovering, previewing, and downloading customized desktop icon packs and wallpapers.",
+        "Developed a category-based browsing structure featuring themes, characters, and organized icon collections.",
+        "Implemented support for multiple download formats, including PNG for previews and ICO for Windows desktop customization.",
+        "Designed an interactive desktop preview experience to help users visualize customized icons and wallpapers.",
+        "Built an expandable creator marketplace where designers can upload, sell, and monetize their own digital asset packs."
+      ]
+    },
+    {
+      "name": "LUNA: Mission Survival – NASA Space Apps Challenge 2026",
+      "technologies": [],
+      "highlights": [
+        "Worked on an interactive educational lunar mission training game.",
+        "Designed gameplay around lunar habitats, life support, radiation protection, and power management.",
+        "Explored space-related scientific data integration to support educational gameplay."
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "Python"
+    ],
+    "Web Technologies": [
+      "HTML",
+      "CSS",
+      "React JS"
+    ],
+    "Frameworks & Backend": [
+      "Flask",
+      "FastAPI",
+      "Flutter"
+    ],
+    "Databases": [
+      "MongoDB",
+      "SQLite",
+      "Redis"
+    ],
+    "AI & APIs": [
+      "DistilBERT",
+      "Google Gemini API"
+    ],
+    "Areas of Interest": [
+      "Software Development",
+      "Artificial Intelligence",
+      "Machine Learning"
+    ]
+  },
+  "extracurricular": [
+    "Participated in 2+ hackathons, including Smart India Hackathon (SIH) and other inter-college hackathons.",
+    "Participated in the NASA Space Apps Challenge 2026."
+  ],
+  "certifications": [
+    "Anthropic AI Fluency – Skilljar Anthropic"
+  ]
+}
